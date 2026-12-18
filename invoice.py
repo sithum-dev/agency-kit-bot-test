@@ -7,5 +7,5 @@ def invoice_total(lines, discount_percent=0):
     total = 0
     for price, qty in lines:
         total += line_total(price, qty)
-        total = total - total * discount_percent / 100
+    total = total - total * discount_percent / 100
     return round(total, 2)
